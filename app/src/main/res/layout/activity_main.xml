@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar Tagihan Santri"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#0B8F3C"
+        android:padding="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:background="#0B8F3C">
+
+        <TextView
+            android:id="@+id/btn1"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Non Bulanan"
+            android:gravity="center"
+            android:textColor="#FFF"
+            android:background="#2E7D32"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:id="@+id/btn2"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:text="Bulanan"
+            android:gravity="center"
+            android:textColor="#000"
+            android:background="#CCCCCC"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:text="Kalender Putra 2026"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+                <TextView
+                    android:text="Nominal"
+                    android:textSize="17dp"
+                    android:layout_width="190dp"
+                    android:layout_height="25dp"/>
+                <TextView
+                    android:text="Rp 60.000"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:id="@+id/btn3"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_button"
+                    android:padding="6dp"
+                    android:textStyle="bold"
+                    android:layout_gravity="top|end"
+                    android:text="Bayar Tagihan"
+                    android:textColor="#0F8A5F"
+                    android:textSize="19dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:text="Kitab Tahun ini"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+                <TextView
+                    android:text="Nominal"
+                    android:textSize="17dp"
+                    android:layout_width="190dp"
+                    android:layout_height="25dp"/>
+                <TextView
+                    android:text="Rp 100.000"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:id="@+id/btn4"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_button"
+                    android:padding="6dp"
+                    android:layout_gravity="top|end"
+                    android:text="Bayar Tagihan"
+                    android:textColor="#0F8A5F"
+                    android:textSize="19dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:text="Kegiatan Ramadhan"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+                <TextView
+                    android:text="Nominal"
+                    android:textSize="17dp"
+                    android:layout_width="190dp"
+                    android:layout_height="25dp"/>
+                <TextView
+                    android:text="Rp 140.000"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:id="@+id/btn5"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_button"
+                    android:padding="6dp"
+                    android:layout_gravity="top|end"
+                    android:text="Bayar Tagihan"
+                    android:textColor="#0F8A5F"
+                    android:textSize="19dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:text="Majlis Solawat KUbro"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="210dp"
+                    android:layout_height="30dp"/>
+                <TextView
+                    android:text="Nominal"
+                    android:textSize="17dp"
+                    android:layout_width="190dp"
+                    android:layout_height="25dp"/>
+                <TextView
+                    android:text="Rp 5.000"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:id="@+id/btn6"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_button"
+                    android:padding="6dp"
+                    android:layout_gravity="top|end"
+                    android:text="Bayar Tagihan"
+                    android:textColor="#0F8A5F"
+                    android:textSize="19dp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:text="Kegiatan Ziarah"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+                <TextView
+                    android:text="Nominal"
+                    android:textSize="17dp"
+                    android:layout_width="190dp"
+                    android:layout_height="25dp"/>
+                <TextView
+                    android:text="Rp 70.000"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_width="190dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:id="@+id/btn7"
+                    android:layout_width="140dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_button"
+                    android:padding="6dp"
+                    android:layout_gravity="top|end"
+                    android:text="Bayar Tagihan"
+                    android:textColor="#0F8A5F"
+                    android:textSize="19dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
